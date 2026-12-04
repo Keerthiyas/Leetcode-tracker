@@ -1,21 +1,19 @@
-// Last updated: 7/13/2026, 10:33:20 AM
-class Solution {
-    public int maxArea(int[] height) {
-        int left = 0;
-        int right = height.length - 1;
-        int maxArea = 0;
-
-        while (left < right) {
-            int currentArea = Math.min(height[left], height[right]) * (right - left);
-            maxArea = Math.max(maxArea, currentArea);
-
-            if (height[left] < height[right]) {
-                left++;
-            } else {
-                right--;
-            }
-        }
-
-        return maxArea;
-    }
-}
+// Last updated: 12/4/2026, 8:01:48 PM
+1class Solution {
+2    public int maxArea(int[] height) {
+3        int l = 0;
+4        int r = height.length-1;
+5        int maxi = 0;
+6        while(l<r){
+7            maxi = Math.max(maxi,Math.min(height[l],height[r])*(r-l));
+8            if(height[l]<height[r])
+9                l++;
+10            else
+11                r--;
+12
+13        }
+14        return maxi;
+15
+16        
+17    }
+18}
