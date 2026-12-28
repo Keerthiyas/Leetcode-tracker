@@ -1,4 +1,4 @@
-// Last updated: 12/28/2026, 11:33:43 AM
+// Last updated: 12/28/2026, 11:34:25 AM
 1class Solution {
 2    public int majorityElement(int[] nums) {
 3        HashMap <Integer,Integer> map = new HashMap<>();
@@ -8,7 +8,7 @@
 7            map.put(i,map.getOrDefault(i,0)+1);
 8        }
 9        for(int i :nums){
-10            if(map.get(i)>=max){
+10            if(map.get(i)>max){
 11                max = map.get(i);
 12                e= i;
 13
